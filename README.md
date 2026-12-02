@@ -28,7 +28,7 @@ The app saves locally by default. To enable public live team sync with no email 
 3. In the app, open **Shared sync**, enter the project URL and publishable/anon key, and use the same workspace code on every team browser. Each browser stores its settings locally.
 4. Click **Connect and sync**. Scene edits and GLB uploads are shared through Supabase Realtime and Storage.
 
-The SQL intentionally allows anonymous read/write access for this workspace and makes uploaded assets publicly readable. Anyone with the project URL, publishable/anon key, and workspace code can access its shared scene and assets. Never put a Supabase service-role key in the browser or repository.
+The SQL intentionally allows anonymous read/write access for this workspace and makes uploaded assets publicly readable. Anyone with the project URL and publishable/anon key can read and edit shared scenes and assets. The workspace code only selects a scene; it is not a password. Never put a Supabase service-role key in the browser or repository.
 
 ## Controls
 
